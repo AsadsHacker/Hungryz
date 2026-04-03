@@ -1,0 +1,123 @@
+.why-choose-us-section {
+  padding: 80px 0;
+  background-color: var(--bg-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.section-leaf-bg {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 120px;
+  height: 120px;
+  opacity: 0.15;
+  transform: rotate(45deg);
+  z-index: 1;
+  pointer-events: none;
+  object-fit: contain;
+}
+
+.why-choose-us-section .section-header {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 60px;
+}
+
+.why-choose-us-section .section-title {
+  text-transform: uppercase;
+  color: #000;
+  font-size: 2.8rem;
+  letter-spacing: -0.5px;
+}
+
+.wcu-subtitle {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.wcu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.wcu-card {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.wcu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-md);
+}
+
+.icon-wrapper {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 25px;
+  background-color: var(--badge-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  transition: var(--transition);
+}
+
+.wcu-card:hover .icon-wrapper {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+/* Important: SVG sizing handled by Lucide react (size 32 passed as prop) */
+
+.wcu-card-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 15px;
+}
+
+.wcu-card-desc {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .wcu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-choose-us-section .section-title {
+    font-size: 2.3rem;
+  }
+  .wcu-card {
+    padding: 30px 20px;
+  }
+  .section-leaf-bg {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media (max-width: 576px) {
+  .wcu-grid {
+    grid-template-columns: 1fr;
+  }
+  .why-choose-us-section {
+    padding: 60px 0;
+  }
+}
